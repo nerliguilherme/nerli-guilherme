@@ -6,9 +6,9 @@ html,body{margin:0;background:transparent}
 .chip{position:absolute;left:56px;top:336px;display:inline-flex;align-items:center;gap:16px;padding:14px 26px 14px 14px;border-radius:999px;background:rgba(20,44,108,.92);color:#fff;font-size:30px;font-weight:700;box-shadow:0 10px 30px rgba(0,0,0,.3)}
 .chip .n{width:48px;height:48px;border-radius:50%;background:#F28E25;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:28px}
 .chip small{display:block;font-size:17px;font-weight:700;letter-spacing:.14em;color:#AFC2F0;margin-bottom:2px}
-.cap{position:absolute;left:56px;right:56px;bottom:430px;background:#fff;border-radius:30px;padding:34px 40px 36px 52px;font-size:46px;line-height:1.22;font-weight:700;color:#142C6C;box-shadow:0 20px 50px rgba(0,0,0,.35)}
-.cap:before{content:"";position:absolute;left:0;top:28px;bottom:28px;width:10px;border-radius:0 6px 6px 0;background:#DB0074}
-.cap b{color:#DB0074;font-weight:800}
+.capw{position:absolute;left:80px;right:80px;bottom:440px;text-align:center}
+.cap{display:inline;padding:6px 16px;line-height:1.62;font-size:38px;font-weight:600;color:#fff;background:rgba(0,0,0,.62);border-radius:10px;-webkit-box-decoration-break:clone;box-decoration-break:clone;letter-spacing:-.01em}
+.cap b{font-weight:600;color:#fff}
 .full{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
 .stripe{position:absolute;left:0;top:0;width:100%;height:14px;background:linear-gradient(90deg,#DB0074 0 33.3%,#004299 33.3% 66.6%,#F28E25 66.6%)}
 </style></head><body><div id="f"></div>
@@ -16,7 +16,7 @@ html,body{margin:0;background:transparent}
 const f=document.getElementById('f');
 window.show=(kind,a,b)=>{
  if(kind==='chip') f.innerHTML=a?`<div class="chip"><div class="n">${a}</div><div><small>NR 35 · TRABALHO EM ALTURA</small>${b}</div></div>`:`<div class="chip" style="padding-left:26px"><div><small>NR 35 · TRABALHO EM ALTURA</small>Equipe Ngraph</div></div>`;
- if(kind==='cap') f.innerHTML=`<div class="cap">${a}</div>`;
+ if(kind==='cap') f.innerHTML=`<div class="capw"><span class="cap">${a}</span></div>`;
  if(kind==='intro') f.innerHTML=`<div class="full" style="background:#0D1530;color:#fff"><div class="stripe"></div>
    <img src="ngraph_branca.svg" style="width:440px;margin-bottom:110px">
    <div style="font-size:30px;font-weight:700;letter-spacing:.2em;color:#F28E25">TREINAMENTO INTERNO</div>

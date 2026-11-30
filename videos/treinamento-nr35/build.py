@@ -16,7 +16,7 @@ def still(name, dur):
          else f'[0:v]scale=1080:1920,setsar=1,fps=30,format=yuv420p,fade=in:st=0:d=0.3[v]',
          '-map', '[v]', '-map', '1:a', *ENC, out])
     parts.append(out)
-still('intro', plan.INTRO)
+# sem introdução
 prev = None
 for i, (src, a, b, ch, caps) in enumerate(plan.SEGS):
     d = round(b - a, 3)
