@@ -1,0 +1,32 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="fonts/fonts.css">
+<style>
+html,body{margin:0;background:transparent}
+*{box-sizing:border-box}
+#f{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:-.02em}
+.chip{position:absolute;left:56px;top:336px;display:inline-flex;align-items:center;gap:16px;padding:14px 26px 14px 14px;border-radius:999px;background:rgba(20,44,108,.92);color:#fff;font-size:30px;font-weight:700;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.chip .n{width:48px;height:48px;border-radius:50%;background:#F28E25;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:28px}
+.chip small{display:block;font-size:17px;font-weight:700;letter-spacing:.14em;color:#AFC2F0;margin-bottom:2px}
+.cap{position:absolute;left:56px;right:56px;bottom:430px;background:#fff;border-radius:30px;padding:34px 40px 36px 52px;font-size:46px;line-height:1.22;font-weight:700;color:#142C6C;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.cap:before{content:"";position:absolute;left:0;top:28px;bottom:28px;width:10px;border-radius:0 6px 6px 0;background:#DB0074}
+.cap b{color:#DB0074;font-weight:800}
+.full{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.stripe{position:absolute;left:0;top:0;width:100%;height:14px;background:linear-gradient(90deg,#DB0074 0 33.3%,#004299 33.3% 66.6%,#F28E25 66.6%)}
+</style></head><body><div id="f"></div>
+<script>
+const f=document.getElementById('f');
+window.show=(kind,a,b)=>{
+ if(kind==='chip') f.innerHTML=a?`<div class="chip"><div class="n">${a}</div><div><small>NR 35 · TRABALHO EM ALTURA</small>${b}</div></div>`:`<div class="chip" style="padding-left:26px"><div><small>NR 35 · TRABALHO EM ALTURA</small>Equipe Ngraph</div></div>`;
+ if(kind==='cap') f.innerHTML=`<div class="cap">${a}</div>`;
+ if(kind==='intro') f.innerHTML=`<div class="full" style="background:#0D1530;color:#fff"><div class="stripe"></div>
+   <img src="ngraph_branca.svg" style="width:440px;margin-bottom:110px">
+   <div style="font-size:30px;font-weight:700;letter-spacing:.2em;color:#F28E25">TREINAMENTO INTERNO</div>
+   <div style="font-size:150px;font-weight:800;letter-spacing:-.05em;line-height:1;margin-top:26px">NR 35</div>
+   <div style="font-size:58px;font-weight:800;margin-top:18px">Trabalho em Altura</div>
+   <div style="margin-top:70px;display:flex;flex-direction:column;gap:14px;font-size:34px;font-weight:600;color:#C7CCE0">
+   ${['Teoria','EPI','Subida no andaime','Resgate','Nós e cordas'].map((t,i)=>`<div><span style="color:#F28E25;font-weight:800">${i+1}</span>&nbsp; ${t}</div>`).join('')}</div></div>`;
+ if(kind==='outro') f.innerHTML=`<div class="full" style="background:#fff;color:#142C6C"><div class="stripe"></div>
+   <img src="ngraph.svg" style="width:560px">
+   <div style="margin-top:90px;font-size:64px;font-weight:800;line-height:1.1">Trabalho seguro,<br><span style="color:#DB0074">todo dia.</span></div>
+   <div style="margin-top:40px;font-size:32px;font-weight:600;color:#6B7280">Treinamento NR 35 · Equipe Ngraph</div></div>`;
+};
+</script></body></html>
