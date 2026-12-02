@@ -1,0 +1,24 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="fonts/fonts.css">
+<style>
+html,body{margin:0;background:transparent}*{box-sizing:border-box}
+#f{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:-.02em}
+.cw{position:absolute;left:60px;right:60px;top:340px;text-align:center}
+.k{display:inline-block;padding:9px 20px;border-radius:999px;background:#F28E25;color:#fff;font-size:24px;font-weight:800;letter-spacing:.14em;margin-bottom:16px}
+.c{display:inline-block;padding:20px 34px;border-radius:24px;background:rgba(20,44,108,.93);color:#fff;font-size:54px;line-height:1.12;font-weight:800;box-shadow:0 14px 40px rgba(0,0,0,.3)}
+.c b{color:#F9B45E}
+.full{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:#fff;color:#142C6C}
+.stripe{position:absolute;left:0;top:0;width:100%;height:14px;background:linear-gradient(90deg,#DB0074 0 33.3%,#004299 33.3% 66.6%,#F28E25 66.6%)}
+</style></head><body><div id="f"></div>
+<script>
+const f=document.getElementById('f');
+window.show=(kind,a,b)=>{
+ if(kind==='cap') f.innerHTML=`<div class="cw">${b?`<div class="k">${b}</div><br>`:''}<div class="c">${a}</div></div>`;
+ if(kind==='end') f.innerHTML=`<div class="full"><div class="stripe"></div>
+  <img src="ngraph.svg" style="width:600px">
+  <div style="margin-top:90px;font-size:70px;font-weight:800;line-height:1.08">Sua marca em <span style="color:#DB0074">3D</span><br>também.</div>
+  <div style="margin-top:26px;font-size:36px;font-weight:600;color:#6B7280">Placas em ACM, letreiros e fachadas</div>
+  <div style="margin-top:70px;display:inline-flex;align-items:center;gap:16px;padding:22px 42px;border-radius:999px;background:#142C6C;color:#fff;font-size:44px;font-weight:800">
+   <svg width="44" height="44" viewBox="0 0 24 24"><path fill="#25D366" d="M12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0012.05 0z"/></svg>(81) 97106-3561</div>
+  <div style="margin-top:28px;font-size:34px;font-weight:700;color:#004299">@ngraph.pe</div></div>`;
+};
+</script></body></html>
