@@ -1,0 +1,60 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:P;font-weight:400;src:url(fonts/poppins-latin-400-normal.woff2)}
+@font-face{font-family:P;font-weight:500;src:url(fonts/poppins-latin-500-normal.woff2)}
+@font-face{font-family:P;font-weight:600;src:url(fonts/poppins-latin-600-normal.woff2)}
+@font-face{font-family:P;font-weight:700;src:url(fonts/poppins-latin-700-normal.woff2)}
+@font-face{font-family:P;font-weight:800;src:url(fonts/poppins-latin-800-normal.woff2)}
+html,body{margin:0}*{box-sizing:border-box}
+.c{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:P,sans-serif;color:#0B0B0B;-webkit-font-smoothing:antialiased}
+.ab{position:absolute}
+h1{margin:0;font-weight:800;letter-spacing:-.045em;line-height:.98;text-align:center}
+.sub{left:40px;right:40px;text-align:center;font-weight:500;color:#555;letter-spacing:-.01em}
+.btn{left:64px;right:64px;height:118px;border-radius:30px;background:#0B0B0B;color:#fff;display:flex;align-items:center;justify-content:center;gap:22px;font-size:46px;font-weight:800;letter-spacing:-.01em}
+.btn svg{width:34px;height:34px}
+.ck{display:flex;align-items:center;gap:16px;font-size:27px;font-weight:700;line-height:1.15}
+.ck i{flex:none;width:58px;height:58px;border-radius:50%;border:3.5px solid #0B4A9E;display:flex;align-items:center;justify-content:center}
+.price{text-align:right;line-height:1}
+.price .k{font-size:30px;font-weight:700}
+.price .v{display:flex;justify-content:flex-end;align-items:flex-start;margin-top:8px;font-weight:800}
+.price .v .r{font-size:32px;margin-top:18px;margin-right:6px}.price .v .n{font-size:112px;letter-spacing:-.05em;line-height:.9}.price .v .d{font-size:44px;margin-top:4px}
+.price .u{font-size:32px;color:#555;font-weight:500;margin-top:10px}
+.hint{left:0;right:0;text-align:center;font-size:26px;font-weight:600;color:#888}
+</style></head><body>
+<!-- 1 -->
+<div class="c" id="a1" style="background:#F3F3F1">
+ <img class="ab" src="ngraph.svg" style="left:64px;top:262px;width:330px">
+ <div class="ab" style="right:64px;top:262px;padding:14px 30px;border:2.5px solid #CFCFCC;border-radius:999px;font-size:26px;font-weight:700;letter-spacing:.16em;color:#333">CARTÃO NFC</div>
+ <h1 class="ab" style="left:0;right:0;top:390px;font-size:158px">Aproximou,<br><span style="color:#2E9E44">avaliou.</span></h1>
+ <div class="ab sub" style="top:715px;font-size:35px">Seu cliente avalia sua empresa<br>no Google em segundos.</div>
+ <img class="ab" src="c1.png" style="left:50%;transform:translateX(-50%);top:810px;height:465px">
+ <div class="ab" style="left:64px;right:64px;top:1262px;height:122px;background:#fff;border-radius:30px;box-shadow:0 6px 22px rgba(0,0,0,.06);display:grid;grid-template-columns:1fr 1.15fr 1fr;align-items:center;text-align:center">
+  <div style="font-size:27px;font-weight:700;line-height:1.15">IPHONE E<br>ANDROID</div>
+  <div style="border-left:2px solid #E2E2E2;border-right:2px solid #E2E2E2;height:96px;display:flex;flex-direction:column;align-items:center;justify-content:center">
+   <div style="font-size:19px;font-weight:700;letter-spacing:.16em;color:#555">A PARTIR DE</div>
+   <div style="display:flex;align-items:flex-start;font-weight:800;line-height:1"><span style="font-size:24px;margin-top:14px;margin-right:6px">R$</span><span style="font-size:66px;letter-spacing:-.04em">45</span><span style="font-size:30px">,90</span></div>
+   <div style="font-size:18px;color:#555">por unidade</div></div>
+  <div style="font-size:27px;font-weight:700;line-height:1.15">SEM<br>MENSALIDADE</div>
+ </div>
+ <div class="ab btn" style="top:1398px">QUERO O MEU CARTÃO <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></div>
+ <div class="ab hint" style="top:1545px">Toque no link e fale com a gente</div>
+</div>
+<!-- 2/3 -->
+<script>
+const two=(id,t1,sub,img,c1,c2,k,u,btn)=>`<div class="c" id="${id}" style="background:radial-gradient(ellipse at 50% 45%,#fff 0,#fff 45%,#EFEFEF 100%)">
+ <img class="ab" src="ngraph.svg" style="left:50%;transform:translateX(-50%);top:262px;width:360px">
+ <h1 class="ab" style="left:0;right:0;top:390px;font-size:${t1[1]}px">${t1[0]}<br><span style="font-size:${t1[3]||t1[1]}px">${t1[2]} <span style="color:#0B4A9E">Google</span>.</span></h1>
+ <div class="ab sub" style="top:705px;font-size:35px">${sub}</div>
+ <img class="ab" src="${img}" style="left:50%;transform:translateX(-50%);top:800px;height:570px">
+ <div class="ab" style="left:48px;top:975px;width:260px">
+  <div class="ck"><i><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0B4A9E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i>${c1}</div>
+  <div style="height:2px;background:#DDD;margin:26px 0"></div>
+  <div class="ck"><i><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0B4A9E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i>${c2}</div>
+ </div>
+ <div class="ab price" style="right:48px;top:975px"><div class="k">${k}</div><div class="v"><span class="r">R$</span><span class="n">45</span><span class="d">,90</span></div><div class="u">${u}</div></div>
+ <div class="ab btn" style="top:1398px">${btn} <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></div>
+ <div class="ab hint" style="top:1545px">Toque no link e fale com a gente</div>
+</div>`;
+document.body.insertAdjacentHTML('beforeend',
+ two('a2',['Seja o Top 1',150,'do'],'Mais avaliações, mais<br>clientes te encontrando.','c2.png','IPHONE E<br>ANDROID','SEM<br>MENSALIDADE','A PARTIR DE','por unidade','QUERO O MEU CARTÃO')+
+ two('a3',['Destaque-se',140,'no',150],'Mais estrelas para sua empresa<br>com um toque do celular.','c3.png','QUALQUER<br>CELULAR','PAGAMENTO<br>ÚNICO','APENAS','cada cartão','GARANTA O SEU'));
+</script></body></html>
