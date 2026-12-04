@@ -1,0 +1,28 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="fonts/fonts.css">
+<style>html,body{margin:0}*{box-sizing:border-box}
+#c{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased;color:#fff;letter-spacing:-.02em;background:#0D1530}
+.stripe{position:absolute;left:0;top:0;width:100%;height:14px;background:linear-gradient(90deg,#DB0074 0 33.3%,#004299 33.3% 66.6%,#F28E25 66.6%)}
+.glow{position:absolute;width:900px;height:900px;border-radius:50%;filter:blur(140px);opacity:.35}
+.logos{position:absolute;left:56px;right:56px;top:640px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.logos div{height:118px;border-radius:20px;background:#fff;display:flex;align-items:center;justify-content:center;padding:14px;overflow:hidden;box-shadow:0 14px 30px rgba(0,0,0,.35)}
+.logos img{max-width:100%;max-height:100%;object-fit:contain}
+.cloud{position:absolute;left:56px;right:56px;top:915px;display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.cloud span{padding:9px 18px;border-radius:999px;background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.14);font-size:23px;font-weight:700;white-space:nowrap}
+.cloud span.h{background:rgba(242,142,37,.16);border-color:rgba(242,142,37,.55)}
+</style></head><body><div id="c"><div class="stripe"></div>
+<div class="glow" style="left:-300px;top:450px;background:#DB0074"></div><div class="glow" style="right:-350px;top:1050px;background:#004299"></div>
+<div style="position:absolute;left:72px;top:270px;right:72px;display:flex;justify-content:space-between;align-items:center">
+ <img src="ngraph_branca.svg" style="width:250px">
+ <span style="padding:10px 22px;border-radius:999px;background:#F28E25;font-size:24px;font-weight:800;letter-spacing:.14em">NOSSOS CLIENTES</span></div>
+<div style="position:absolute;left:72px;right:72px;top:380px;font-size:86px;font-weight:800;line-height:1.02">Quem confia<br>na <span style="color:#F9B45E">NGraph</span></div>
+<div style="position:absolute;left:72px;right:72px;top:572px;font-size:30px;font-weight:500;color:#C7CCE0">Empresas que já trabalharam e trabalham com a gente.</div>
+<div class="logos" id="lg"></div>
+<div class="cloud" id="cl"></div>
+<div style="position:absolute;left:72px;right:72px;top:1450px;text-align:center;font-size:33px;font-weight:700">Obrigado pela confiança! <span style="color:#F9B45E">Sua marca é a próxima?</span></div>
+</div>
+<script>
+document.getElementById('lg').innerHTML=['mrv','uninassau','estapar','revitafio','adtsa','blaser','leve','trevo'].map(l=>`<div><img src="img/logo_${l}.jpg"></div>`).join('');
+const H=['O Rei da Pizza','SESI Ibura','Flash Eletropostos','Vilaverde','Espelho Meu','Monterrey Residencial'];
+const N=['TS Lazer',"D'Paleteiros",'Mavi Club','Mendes Import Car','Flávio Júnior Advogado','Pan Premium','Ana Silva','Sariteia','Fibernett','Conecta','Laboplan','Ridente','Innova Cell','Amor Saúde','Friopeças','Cavalcanti\'s','Mercatto','Weyne','SL Farma',"Drogaria D'Paula",'Ramyla Melo','Pousada Maria de Lourdes','Meryson Guedes','Dom Lipe','DM'];
+document.getElementById('cl').innerHTML=[...H.map(n=>`<span class="h">${n}</span>`),...N.map(n=>`<span>${n}</span>`)].join('')+'<span style="border-style:dashed;color:#F9B45E">e muitos outros…</span>';
+</script></body></html>
