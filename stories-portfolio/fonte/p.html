@@ -22,9 +22,10 @@ window.render=d=>{
   <span style="padding:10px 22px;border-radius:999px;background:#F28E25;font-size:24px;font-weight:800;letter-spacing:.14em">PROJETO REALIZADO</span></div>
  <div style="position:absolute;left:72px;right:72px;top:390px;font-size:${d.fs||84}px;font-weight:800;line-height:1.02;white-space:nowrap">${d.t}</div>
  <div style="position:absolute;left:72px;top:490px;font-size:36px;font-weight:600;color:#C7CCE0">${d.cli}</div>
- ${ph(d.p1,'',`left:56px;top:${mt}px;width:600px;height:${mh}px`)}
+ ${d.p2?`${ph(d.p1,'',`left:56px;top:${mt}px;width:600px;height:${mh}px`)}
  ${ph(d.p2,'in',`right:56px;top:${it}px;width:380px;height:${ih}px`)}
- <div style="position:absolute;right:56px;width:380px;top:${it+ih+16}px;font-size:26px;font-weight:700;color:#C7CCE0;text-align:center">${d.cap}</div>
+ <div style="position:absolute;right:56px;width:380px;top:${it+ih+16}px;font-size:26px;font-weight:700;color:#C7CCE0;text-align:center">${d.cap}</div>`
+ :`${ph(d.p1,'',`left:90px;top:560px;width:900px;height:${Math.round(Math.min(850,900/d.ar1))}px`)}`}
  <div style="position:absolute;left:72px;right:72px;top:1432px;display:flex;align-items:center;justify-content:space-between">
   <div style="font-size:34px;font-weight:700;line-height:1.2">${d.q||'Quer um projeto<br>assim? <span style="color:#F9B45E">Chama!</span>'}</div>${WA}</div>`;
 };
