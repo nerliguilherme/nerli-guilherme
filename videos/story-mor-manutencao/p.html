@@ -1,0 +1,32 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="fonts/fonts.css">
+<style>html,body{margin:0}*{box-sizing:border-box}
+#c{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased;color:#fff;letter-spacing:-.02em;background:#0D1530}
+.stripe{position:absolute;left:0;top:0;width:100%;height:14px;background:linear-gradient(90deg,#DB0074 0 33.3%,#004299 33.3% 66.6%,#F28E25 66.6%)}
+.glow{position:absolute;width:900px;height:900px;border-radius:50%;filter:blur(140px);opacity:.35}
+.ph{position:absolute;border-radius:30px;overflow:hidden;box-shadow:0 40px 80px rgba(0,0,0,.55);background:#000}
+.ph .bg{position:absolute;inset:-40px;background-size:cover;background-position:center;filter:blur(26px) brightness(.6)}
+.ph img{position:relative;width:100%;height:100%;object-fit:contain;display:block}
+.in{border:8px solid #fff}
+</style></head><body><div id="c"></div>
+<script>
+const I='img/';
+const WA=`<div style="display:inline-flex;align-items:center;gap:12px;padding:18px 30px;border-radius:999px;background:#25D366;font-size:32px;font-weight:800"><svg width="36" height="36" viewBox="0 0 24 24"><path fill="#fff" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>(81) 97106-3561</div>`;
+const ph=(f,cls,st)=>`<div class="ph ${cls}" style="${st}"><div class="bg" style="background-image:url(${I+f}.jpg)"></div><img src="${I+f}.jpg"></div>`;
+window.render=d=>{
+ const mh=Math.round(Math.max(560,Math.min(850,600/d.ar1)));const mt=560+Math.round((850-mh)/2);
+ const ih=Math.round(Math.max(330,Math.min(580,364/d.ar2)));const it=740+Math.round((580-ih)/2);
+ document.getElementById('c').innerHTML=`<div class="stripe"></div>
+ <div class="glow" style="left:-300px;top:500px;background:#DB0074"></div><div class="glow" style="right:-350px;top:1000px;background:#004299"></div>
+ <div style="position:absolute;left:72px;top:270px;right:72px;display:flex;justify-content:space-between;align-items:center">
+  <img src="ngraph_branca.svg" style="width:250px">
+  <span style="padding:10px 22px;border-radius:999px;background:#F28E25;font-size:24px;font-weight:800;letter-spacing:.14em">${d.pill||"PROJETO REALIZADO"}</span></div>
+ <div style="position:absolute;left:72px;right:72px;top:390px;font-size:${d.fs||84}px;font-weight:800;line-height:1.02;white-space:nowrap">${d.t}</div>
+ <div style="position:absolute;left:72px;top:490px;font-size:36px;font-weight:600;color:#C7CCE0">${d.cli}</div>
+ ${d.p2?`${ph(d.p1,'',`left:56px;top:${mt}px;width:600px;height:${mh}px`)}
+ ${ph(d.p2,'in',`right:56px;top:${it}px;width:380px;height:${ih}px`)}
+ <div style="position:absolute;right:56px;width:380px;top:${it+ih+16}px;font-size:26px;font-weight:700;color:#C7CCE0;text-align:center">${d.cap}</div>`
+ :`${ph(d.p1,'',`left:90px;top:560px;width:900px;height:${Math.round(Math.min(850,900/d.ar1))}px`)}`}
+ <div style="position:absolute;left:72px;right:72px;top:1432px;display:flex;align-items:center;justify-content:space-between">
+  <div style="font-size:34px;font-weight:700;line-height:1.2">${d.q||'Quer um projeto<br>assim? <span style="color:#F9B45E">Chama!</span>'}</div>${WA}</div>`;
+};
+</script></body></html>
