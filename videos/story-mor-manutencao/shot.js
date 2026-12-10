@@ -1,7 +1,7 @@
 const {chromium}=require('playwright');const {execFileSync}=require('child_process');
 const O='/home/user/nerli-guilherme/videos/';
 const Y='<span style="color:#F9B45E">';
-const L=[['mor-manutencao',{pill:'SERVIÇO REALIZADO',t:`Manutenção de ${Y}letreiro</span>`,fs:80,cli:'MOR · letreiro iluminado e revisado',p1:'mor_noite',p2:'mor_equipe',cap:'Equipe NGraph com EPI e segurança',q:'Seu letreiro precisa<br>de <span style="color:#F9B45E">cuidado?</span>'}]];
+const L=[['mor-manutencao',{pill:'SERVIÇO REALIZADO',t:`Manutenção de ${Y}letreiro</span>`,fs:80,cli:'MOR · letreiro iluminado e revisado',p1:'mor_noite',q:'Seu letreiro precisa<br>de <span style="color:#F9B45E">cuidado?</span>'}]];
 (async()=>{require('fs').mkdirSync(O,{recursive:true});
 const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1920},deviceScaleFactor:2});
 await p.goto('file://'+__dirname+'/p.html');await p.evaluate(()=>document.fonts.ready);
