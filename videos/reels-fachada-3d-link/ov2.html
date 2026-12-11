@@ -1,0 +1,18 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="fonts/fonts.css">
+<style>
+html,body{margin:0;background:transparent}
+*{box-sizing:border-box}
+body{font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:-.02em;padding:20px}
+.chip{display:inline-flex;align-items:center;gap:16px;padding:12px 28px 12px 12px;border-radius:999px;background:rgba(20,44,108,.94);color:#fff;font-size:30px;font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.28)}
+.chip .n{width:46px;height:46px;border-radius:50%;background:#F28E25;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:26px}
+.chip small{display:block;font-size:16px;font-weight:700;letter-spacing:.14em;color:#AFC2F0;margin-bottom:1px}
+.sub{display:inline-flex;align-items:center;gap:12px;padding:10px 22px;border-radius:999px;background:rgba(255,255,255,.95);color:#142C6C;font-size:27px;font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.sub i{width:12px;height:12px;border-radius:50%;background:#DB0074;display:block}
+</style></head><body><div id="f" style="display:inline-block"></div>
+<script>
+const f=document.getElementById('f');
+window.show=(kind,a,b)=>{
+ if(kind==='chip') f.innerHTML=`<div class="chip"><div class="n" style="background:#DB0074"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></div><div><small>${a}</small>${b}</div></div>`;
+ if(kind==='sub') f.innerHTML=`<div class="sub"><i></i>${a}</div>`;
+};
+</script></body></html>
